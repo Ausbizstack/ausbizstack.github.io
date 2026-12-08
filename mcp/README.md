@@ -6,9 +6,9 @@ Copy-paste MCP configs that give Claude, Cursor, VS Code or any MCP client a foc
 
 | Preset | Actors | Endpoint |
 |---|---|---|
-| [AusBizStack Website Audit](website-audit/) | 3 | `https://mcp.apify.com/?tools=ausbizstack/lighthouse-core-web-vitals-bulk-auditor,ausbizstack/agent-readiness-bulk-auditor,ausbizstack/ai-geo-llms-txt-auditor` |
-| [AusBizStack B2B Enrichment](b2b-enrichment/) | 6 | `https://mcp.apify.com/?tools=ausbizstack/company-enrichment-by-domain,ausbizstack/b2b-tech-stack-contact-abn-enricher,ausbizstack/b2b-email-security-dmarc-spf-auditor,ausbizstack/au-abn-kyb-commercial-lead-enricher,ausbizstack/b2b-hiring-intent-ats-careers-enricher,ausbizstack/shopify-ecommerce-tech-pixel-auditor` |
-| [AusBizStack Actors (all 12)](all/) | 12 | `https://mcp.apify.com/?tools=ausbizstack/b2b-tech-stack-contact-abn-enricher,ausbizstack/ai-geo-llms-txt-auditor,ausbizstack/b2b-email-security-dmarc-spf-auditor,ausbizstack/au-abn-kyb-commercial-lead-enricher,ausbizstack/shopify-ecommerce-tech-pixel-auditor,ausbizstack/b2b-hiring-intent-ats-careers-enricher,ausbizstack/b2b-saas-pricing-tier-plg-auditor,ausbizstack/multi-location-franchise-footprint-mapper,ausbizstack/website-screenshot-api,ausbizstack/company-enrichment-by-domain,ausbizstack/agent-readiness-bulk-auditor,ausbizstack/lighthouse-core-web-vitals-bulk-auditor` |
+| [AusBizStack Website Audit](website-audit/) | 3 | `https://mcp.apify.com/?tools=ausbizstack/lighthouse-pagespeed-audit,ausbizstack/agent-readiness-bulk-auditor,ausbizstack/llms-txt-generator` |
+| [AusBizStack B2B Enrichment](b2b-enrichment/) | 6 | `https://mcp.apify.com/?tools=ausbizstack/company-enrichment-by-domain,ausbizstack/tech-stack-detector,ausbizstack/dmarc-checker,ausbizstack/abn-lookup,ausbizstack/ats-detector,ausbizstack/shopify-app-detector` |
+| [AusBizStack Actors (all 12)](all/) | 12 | `https://mcp.apify.com/?tools=ausbizstack/tech-stack-detector,ausbizstack/llms-txt-generator,ausbizstack/dmarc-checker,ausbizstack/abn-lookup,ausbizstack/shopify-app-detector,ausbizstack/ats-detector,ausbizstack/saas-pricing-scraper,ausbizstack/store-locator-scraper,ausbizstack/website-screenshot-api,ausbizstack/company-enrichment-by-domain,ausbizstack/agent-readiness-bulk-auditor,ausbizstack/lighthouse-pagespeed-audit` |
 
 Each folder has `cursor.mcp.json`, `vscode.mcp.json`, `claude_desktop_config.json`, a README and a `server.json` for the [official MCP Registry](https://registry.modelcontextprotocol.io/).
 
