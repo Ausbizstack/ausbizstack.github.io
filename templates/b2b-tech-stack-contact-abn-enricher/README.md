@@ -1,6 +1,6 @@
 # Tech Stack Detector & Contact Enrichment (Bulk) → Google Sheets (Make and n8n)
 
-Runs the [Tech Stack Detector & Contact Enrichment (Bulk)](https://apify.com/ausbizstack/b2b-tech-stack-contact-abn-enricher) Apify Actor on a list of domains and appends one row per result to a Google Sheet.
+Runs the [Tech Stack Detector & Contact Enrichment (Bulk)](https://apify.com/ausbizstack/tech-stack-detector) Apify Actor on a list of domains and appends one row per result to a Google Sheet.
 
 ## Files
 - Make: `../make/b2b-tech-stack-contact-abn-enricher.blueprint.json` (Scenarios → Create new → ⋯ → Import blueprint)
@@ -17,5 +17,5 @@ Runs the [Tech Stack Detector & Contact Enrichment (Bulk)](https://apify.com/aus
 ## Notes
 - Uses Apify's `run-sync-get-dataset-items` endpoint (waits up to 300 seconds). For lists of more than about 50 domains, start the run asynchronously and fetch the dataset when it finishes.
 - List fields are joined with commas so they fit in one cell.
-- Pricing is pay-per-result. See the [Store page](https://apify.com/ausbizstack/b2b-tech-stack-contact-abn-enricher) for current rates.
+- Pricing is pay-per-result. See the [Store page](https://apify.com/ausbizstack/tech-stack-detector) for current rates.
 - Before you submit these templates anywhere, import them once and do a test run. Blueprints are hand-written JSON.
