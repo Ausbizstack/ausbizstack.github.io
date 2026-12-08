@@ -15,7 +15,7 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://api.apify.com/v2/acts/ausbizstack~b2b-tech-stack-contact-abn-enricher/run-sync-get-dataset-items?timeout=300",
+        "url": "https://api.apify.com/v2/acts/ausbizstack~tech-stack-detector/run-sync-get-dataset-items?timeout=300",
         "authentication": "genericCredentialType",
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
