@@ -5,7 +5,7 @@
       "args": [
         "-y",
         "mcp-remote@latest",
-        "https://mcp.apify.com/?tools=ausbizstack/lighthouse-core-web-vitals-bulk-auditor,ausbizstack/agent-readiness-bulk-auditor,ausbizstack/ai-geo-llms-txt-auditor"
+        "https://mcp.apify.com/?tools=ausbizstack/lighthouse-pagespeed-audit,ausbizstack/agent-readiness-bulk-auditor,ausbizstack/llms-txt-generator"
       ]
     }
   }
