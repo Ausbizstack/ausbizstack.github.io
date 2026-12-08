@@ -10,7 +10,7 @@
         "useNewZLibDeCompress": true
       },
       "mapper": {
-        "url": "https://api.apify.com/v2/acts/ausbizstack~au-abn-kyb-commercial-lead-enricher/run-sync-get-dataset-items?timeout=300",
+        "url": "https://api.apify.com/v2/acts/ausbizstack~abn-lookup/run-sync-get-dataset-items?timeout=300",
         "method": "post",
         "headers": [
           {
