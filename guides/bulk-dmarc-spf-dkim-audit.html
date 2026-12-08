@@ -35,7 +35,7 @@
 <div class="breadcrumb"><a href="../">Home</a> › <a href="./">Guides</a></div>
 <h1>How to bulk-check DMARC, SPF and DKIM for a whole client list</h1>
 <p><strong>Who this is for:</strong> MSPs, IT providers, deliverability consultants and agencies that look after email for many domains and want one table showing who is exposed to spoofing, and what DNS record fixes it.</p>
-<p><strong>Tool used:</strong> <a href="https://apify.com/ausbizstack/b2b-email-security-dmarc-spf-auditor" target="_blank" rel="noopener noreferrer">DMARC Checker – Bulk DMARC, SPF &amp; DKIM Email Security Audit</a> (Apify Store, pay per domain).</p>
+<p><strong>Tool used:</strong> <a href="https://apify.com/ausbizstack/dmarc-checker" target="_blank" rel="noopener noreferrer">DMARC Checker – Bulk DMARC, SPF &amp; DKIM Email Security Audit</a> (Apify Store, pay per domain).</p>
 <h2>What you get per domain</h2>
 <p>One row per domain with, among others:</p>
 <ul>
@@ -51,7 +51,7 @@
 <p>Export the client or prospect list from your CRM, PSA or spreadsheet and keep just the domain column. Website URLs and bare domains both work; duplicates are fine.</p>
 <h2>Step 2: Run the Actor</h2>
 <ol>
-<li>Open the <a href="https://apify.com/ausbizstack/b2b-email-security-dmarc-spf-auditor" target="_blank" rel="noopener noreferrer">Actor page</a> and click <strong>Try for free</strong> (a free Apify account comes with monthly platform credit).</li>
+<li>Open the <a href="https://apify.com/ausbizstack/dmarc-checker" target="_blank" rel="noopener noreferrer">Actor page</a> and click <strong>Try for free</strong> (a free Apify account comes with monthly platform credit).</li>
 <li>Paste your domains into <strong>Target Domains</strong>, or switch to the JSON editor and use:</li>
 </ol>
 <pre><code class="language-json">{
@@ -80,18 +80,18 @@
 <p><strong>n8n:</strong> install the Apify node (<code>@apify/n8n-nodes-apify</code>, see <a href="https://docs.apify.com/platform/integrations/n8n" target="_blank" rel="noopener noreferrer">Apify's n8n guide</a>) and use <strong>Run an Actor and get dataset</strong>, or import our HTTP-based workflow: <a href="../templates/n8n/b2b-email-security-dmarc-spf-auditor.workflow.json">templates/n8n/b2b-email-security-dmarc-spf-auditor.workflow.json</a>. Setup notes: <a href="../templates/b2b-email-security-dmarc-spf-auditor/README.md">template README</a>.</p>
 <p><strong>Monthly re-check:</strong> save your input as an Apify <strong>Task</strong> and attach a <strong>Schedule</strong> (for example the first Monday of each month). DNS changes show up as changed rows in the next run.</p>
 <p><strong>Direct API call</strong> (any tool that can send HTTP):</p>
-<pre><code class="language-bash">curl -X POST &quot;https://api.apify.com/v2/acts/ausbizstack~b2b-email-security-dmarc-spf-auditor/run-sync-get-dataset-items?format=json&quot; \
+<pre><code class="language-bash">curl -X POST &quot;https://api.apify.com/v2/acts/ausbizstack~dmarc-checker/run-sync-get-dataset-items?format=json&quot; \
   -H &quot;Authorization: Bearer YOUR_APIFY_API_TOKEN&quot; \
   -H &quot;Content-Type: application/json&quot; \
   -d '{&quot;domains&quot;: [&quot;clientone.com.au&quot;, &quot;clienttwo.com&quot;]}'
 </code></pre>
 <h2>Cost</h2>
-<p>$0.01 per domain audited on the Free tier ($10 per 1,000), lower on Apify's Bronze, Silver and Gold plans. Invalid, duplicate and unreachable domains are not charged. Current prices are on the <a href="https://apify.com/ausbizstack/b2b-email-security-dmarc-spf-auditor" target="_blank" rel="noopener noreferrer">Store page</a>.</p>
+<p>$0.01 per domain audited on the Free tier ($10 per 1,000), lower on Apify's Bronze, Silver and Gold plans. Invalid, duplicate and unreachable domains are not charged. Current prices are on the <a href="https://apify.com/ausbizstack/dmarc-checker" target="_blank" rel="noopener noreferrer">Store page</a>.</p>
 <h2>FAQ</h2>
 <p><strong>Does it send test emails?</strong> No. It only reads public DNS records and public HTTP headers.</p>
 <p><strong>Can it prove DKIM is missing?</strong> No. DKIM selectors can be any name. The Actor reports the selectors it found among 13 common ones, so treat "none found" as "check with the mail platform".</p>
-<p><strong>Can I use it from an AI agent?</strong> Yes, through the <a href="https://docs.apify.com/platform/integrations/mcp" target="_blank" rel="noopener noreferrer">Apify MCP server</a>: <code>https://mcp.apify.com/?tools=ausbizstack/b2b-email-security-dmarc-spf-auditor</code>.</p>
-<div class="guide-cta"><strong>Try it:</strong> <a href="https://apify.com/ausbizstack/b2b-email-security-dmarc-spf-auditor" target="_blank" rel="noopener noreferrer">open the Actor on Apify Store →</a> · <a href="./">more guides</a></div>
+<p><strong>Can I use it from an AI agent?</strong> Yes, through the <a href="https://docs.apify.com/platform/integrations/mcp" target="_blank" rel="noopener noreferrer">Apify MCP server</a>: <code>https://mcp.apify.com/?tools=ausbizstack/dmarc-checker</code>.</p>
+<div class="guide-cta"><strong>Try it:</strong> <a href="https://apify.com/ausbizstack/dmarc-checker" target="_blank" rel="noopener noreferrer">open the Actor on Apify Store →</a> · <a href="./">more guides</a></div>
   </main>
   <footer>
     <div class="container">
