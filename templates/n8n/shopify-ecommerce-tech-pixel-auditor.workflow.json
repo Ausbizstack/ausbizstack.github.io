@@ -15,7 +15,7 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://api.apify.com/v2/acts/ausbizstack~shopify-ecommerce-tech-pixel-auditor/run-sync-get-dataset-items?timeout=300",
+        "url": "https://api.apify.com/v2/acts/ausbizstack~shopify-app-detector/run-sync-get-dataset-items?timeout=300",
         "authentication": "genericCredentialType",
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
