@@ -10,7 +10,7 @@
         "useNewZLibDeCompress": true
       },
       "mapper": {
-        "url": "https://api.apify.com/v2/acts/ausbizstack~b2b-hiring-intent-ats-careers-enricher/run-sync-get-dataset-items?timeout=300",
+        "url": "https://api.apify.com/v2/acts/ausbizstack~ats-detector/run-sync-get-dataset-items?timeout=300",
         "method": "post",
         "headers": [
           {
