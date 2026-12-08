@@ -5,16 +5,16 @@ Company data, tech stack, DMARC/SPF, ABN, hiring and Shopify signals by domain v
 Endpoint (official hosted Apify MCP server, preloaded with these Actors):
 
 ```text
-https://mcp.apify.com/?tools=ausbizstack/company-enrichment-by-domain,ausbizstack/b2b-tech-stack-contact-abn-enricher,ausbizstack/b2b-email-security-dmarc-spf-auditor,ausbizstack/au-abn-kyb-commercial-lead-enricher,ausbizstack/b2b-hiring-intent-ats-careers-enricher,ausbizstack/shopify-ecommerce-tech-pixel-auditor
+https://mcp.apify.com/?tools=ausbizstack/company-enrichment-by-domain,ausbizstack/tech-stack-detector,ausbizstack/dmarc-checker,ausbizstack/abn-lookup,ausbizstack/ats-detector,ausbizstack/shopify-app-detector
 ```
 
 ## Tools
 - [`ausbizstack--company-enrichment-by-domain`](https://apify.com/ausbizstack/company-enrichment-by-domain)
-- [`ausbizstack--b2b-tech-stack-contact-abn-enricher`](https://apify.com/ausbizstack/b2b-tech-stack-contact-abn-enricher)
-- [`ausbizstack--b2b-email-security-dmarc-spf-auditor`](https://apify.com/ausbizstack/b2b-email-security-dmarc-spf-auditor)
-- [`ausbizstack--au-abn-kyb-commercial-lead-enricher`](https://apify.com/ausbizstack/au-abn-kyb-commercial-lead-enricher)
-- [`ausbizstack--b2b-hiring-intent-ats-careers-enricher`](https://apify.com/ausbizstack/b2b-hiring-intent-ats-careers-enricher)
-- [`ausbizstack--shopify-ecommerce-tech-pixel-auditor`](https://apify.com/ausbizstack/shopify-ecommerce-tech-pixel-auditor)
+- [`ausbizstack--b2b-tech-stack-contact-abn-enricher`](https://apify.com/ausbizstack/tech-stack-detector)
+- [`ausbizstack--b2b-email-security-dmarc-spf-auditor`](https://apify.com/ausbizstack/dmarc-checker)
+- [`ausbizstack--au-abn-kyb-commercial-lead-enricher`](https://apify.com/ausbizstack/abn-lookup)
+- [`ausbizstack--b2b-hiring-intent-ats-careers-enricher`](https://apify.com/ausbizstack/ats-detector)
+- [`ausbizstack--shopify-ecommerce-tech-pixel-auditor`](https://apify.com/ausbizstack/shopify-app-detector)
 
 Plus Apify's run helpers: `get-actor-run`, `get-dataset-items`, `get-key-value-store-record`, `abort-actor-run`.
 
@@ -22,7 +22,7 @@ Plus Apify's run helpers: `get-actor-run`, `get-dataset-items`, `get-key-value-s
 - **Cursor:** copy `cursor.mcp.json` into `.cursor/mcp.json`.
 - **VS Code (Copilot):** copy `vscode.mcp.json` into `.vscode/mcp.json`.
 - **Claude Desktop:** merge `claude_desktop_config.json` (uses the `mcp-remote` stdio bridge).
-- **Claude Code:** `claude mcp add --transport http ausbizstack-b2b-enrichment "https://mcp.apify.com/?tools=ausbizstack/company-enrichment-by-domain,ausbizstack/b2b-tech-stack-contact-abn-enricher,ausbizstack/b2b-email-security-dmarc-spf-auditor,ausbizstack/au-abn-kyb-commercial-lead-enricher,ausbizstack/b2b-hiring-intent-ats-careers-enricher,ausbizstack/shopify-ecommerce-tech-pixel-auditor"`
+- **Claude Code:** `claude mcp add --transport http ausbizstack-b2b-enrichment "https://mcp.apify.com/?tools=ausbizstack/company-enrichment-by-domain,ausbizstack/tech-stack-detector,ausbizstack/dmarc-checker,ausbizstack/abn-lookup,ausbizstack/ats-detector,ausbizstack/shopify-app-detector"`
 
 Sign in to Apify with OAuth when the client asks, or send `Authorization: Bearer <your Apify token>`. Without auth the endpoint answers HTTP 401.
 
