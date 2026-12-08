@@ -1,6 +1,6 @@
 # SaaS Pricing Page Scraper & Plan Tier Auditor → Google Sheets (Make and n8n)
 
-Runs the [SaaS Pricing Page Scraper & Plan Tier Auditor](https://apify.com/ausbizstack/b2b-saas-pricing-tier-plg-auditor) Apify Actor on a list of domains and appends one row per result to a Google Sheet.
+Runs the [SaaS Pricing Page Scraper & Plan Tier Auditor](https://apify.com/ausbizstack/saas-pricing-scraper) Apify Actor on a list of domains and appends one row per result to a Google Sheet.
 
 ## Files
 - Make: `../make/b2b-saas-pricing-tier-plg-auditor.blueprint.json` (Scenarios → Create new → ⋯ → Import blueprint)
@@ -17,5 +17,5 @@ Runs the [SaaS Pricing Page Scraper & Plan Tier Auditor](https://apify.com/ausbi
 ## Notes
 - Uses Apify's `run-sync-get-dataset-items` endpoint (waits up to 300 seconds). For lists of more than about 50 domains, start the run asynchronously and fetch the dataset when it finishes.
 - List fields are joined with commas so they fit in one cell.
-- Pricing is pay-per-result. See the [Store page](https://apify.com/ausbizstack/b2b-saas-pricing-tier-plg-auditor) for current rates.
+- Pricing is pay-per-result. See the [Store page](https://apify.com/ausbizstack/saas-pricing-scraper) for current rates.
 - Before you submit these templates anywhere, import them once and do a test run. Blueprints are hand-written JSON.
