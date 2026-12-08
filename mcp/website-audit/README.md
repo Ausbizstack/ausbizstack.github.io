@@ -5,13 +5,13 @@ Bulk Lighthouse/Core Web Vitals, AI agent-readiness and llms.txt audits via Apif
 Endpoint (official hosted Apify MCP server, preloaded with these Actors):
 
 ```text
-https://mcp.apify.com/?tools=ausbizstack/lighthouse-core-web-vitals-bulk-auditor,ausbizstack/agent-readiness-bulk-auditor,ausbizstack/ai-geo-llms-txt-auditor
+https://mcp.apify.com/?tools=ausbizstack/lighthouse-pagespeed-audit,ausbizstack/agent-readiness-bulk-auditor,ausbizstack/llms-txt-generator
 ```
 
 ## Tools
-- [`ausbizstack--lighthouse-core-web-vitals-bulk-auditor`](https://apify.com/ausbizstack/lighthouse-core-web-vitals-bulk-auditor)
+- [`ausbizstack--lighthouse-core-web-vitals-bulk-auditor`](https://apify.com/ausbizstack/lighthouse-pagespeed-audit)
 - [`ausbizstack--agent-readiness-bulk-auditor`](https://apify.com/ausbizstack/agent-readiness-bulk-auditor)
-- [`ausbizstack--ai-geo-llms-txt-auditor`](https://apify.com/ausbizstack/ai-geo-llms-txt-auditor)
+- [`ausbizstack--ai-geo-llms-txt-auditor`](https://apify.com/ausbizstack/llms-txt-generator)
 
 Plus Apify's run helpers: `get-actor-run`, `get-dataset-items`, `get-key-value-store-record`, `abort-actor-run`.
 
@@ -19,7 +19,7 @@ Plus Apify's run helpers: `get-actor-run`, `get-dataset-items`, `get-key-value-s
 - **Cursor:** copy `cursor.mcp.json` into `.cursor/mcp.json`.
 - **VS Code (Copilot):** copy `vscode.mcp.json` into `.vscode/mcp.json`.
 - **Claude Desktop:** merge `claude_desktop_config.json` (uses the `mcp-remote` stdio bridge).
-- **Claude Code:** `claude mcp add --transport http ausbizstack-website-audit "https://mcp.apify.com/?tools=ausbizstack/lighthouse-core-web-vitals-bulk-auditor,ausbizstack/agent-readiness-bulk-auditor,ausbizstack/ai-geo-llms-txt-auditor"`
+- **Claude Code:** `claude mcp add --transport http ausbizstack-website-audit "https://mcp.apify.com/?tools=ausbizstack/lighthouse-pagespeed-audit,ausbizstack/agent-readiness-bulk-auditor,ausbizstack/llms-txt-generator"`
 
 Sign in to Apify with OAuth when the client asks, or send `Authorization: Bearer <your Apify token>`. Without auth the endpoint answers HTTP 401.
 
