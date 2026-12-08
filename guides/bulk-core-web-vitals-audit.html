@@ -35,7 +35,7 @@
 <div class="breadcrumb"><a href="../">Home</a> › <a href="./">Guides</a></div>
 <h1>How to run bulk Lighthouse and Core Web Vitals audits for many websites</h1>
 <p><strong>Who this is for:</strong> web and SEO agencies auditing client or prospect sites, developers checking which templates are slow, and anyone who wants a weekly alert when a deploy makes pages slower.</p>
-<p><strong>Tool used:</strong> <a href="https://apify.com/ausbizstack/lighthouse-core-web-vitals-bulk-auditor" target="_blank" rel="noopener noreferrer">Lighthouse &amp; Core Web Vitals Bulk Auditor</a> (Apify Store, pay per page audit). It runs the official <code>lighthouse</code> npm package (v13) in Google Chrome, the same engine as PageSpeed Insights and Chrome DevTools.</p>
+<p><strong>Tool used:</strong> <a href="https://apify.com/ausbizstack/lighthouse-pagespeed-audit" target="_blank" rel="noopener noreferrer">Lighthouse &amp; Core Web Vitals Bulk Auditor</a> (Apify Store, pay per page audit). It runs the official <code>lighthouse</code> npm package (v13) in Google Chrome, the same engine as PageSpeed Insights and Chrome DevTools.</p>
 <h2>What you get per page and device</h2>
 <ul>
 <li>Performance, accessibility, best-practices and SEO scores (0-100), an overall score and an A-F performance grade</li>
@@ -48,7 +48,7 @@
 <h2>Step 1: Build the URL list</h2>
 <p>Bare domains audit the homepage. Full URLs audit that page. To cover more than the homepage without listing pages by hand, set <code>maxPagesPerDomain</code> (1-10) and the Actor adds pages from the sitemap or homepage links, one per section.</p>
 <h2>Step 2: Run the audit</h2>
-<p>Open the <a href="https://apify.com/ausbizstack/lighthouse-core-web-vitals-bulk-auditor" target="_blank" rel="noopener noreferrer">Actor page</a>, click <strong>Try for free</strong>, and use the form or this JSON:</p>
+<p>Open the <a href="https://apify.com/ausbizstack/lighthouse-pagespeed-audit" target="_blank" rel="noopener noreferrer">Actor page</a>, click <strong>Try for free</strong>, and use the form or this JSON:</p>
 <pre><code class="language-json">{
   &quot;urls&quot;: [&quot;clientone.com.au&quot;, &quot;https://www.clienttwo.com/pricing&quot;, &quot;clientthree.co.uk&quot;],
   &quot;strategy&quot;: &quot;both&quot;,
@@ -84,7 +84,7 @@
 <li><strong>n8n:</strong> the Apify node's <strong>On new Apify Event</strong> trigger (Succeeded) for this Actor, then <strong>Get Dataset Items</strong>, then an IF node on <code>monitor.regression</code> (<a href="https://docs.apify.com/platform/integrations/n8n" target="_blank" rel="noopener noreferrer">Apify's n8n guide</a>).</li>
 <li><strong>API:</strong></li>
 </ul>
-<pre><code class="language-bash">curl -X POST &quot;https://api.apify.com/v2/acts/ausbizstack~lighthouse-core-web-vitals-bulk-auditor/runs&quot; \
+<pre><code class="language-bash">curl -X POST &quot;https://api.apify.com/v2/acts/ausbizstack~lighthouse-pagespeed-audit/runs&quot; \
   -H &quot;Authorization: Bearer YOUR_APIFY_API_TOKEN&quot; \
   -H &quot;Content-Type: application/json&quot; \
   -d '{&quot;urls&quot;: [&quot;clientone.com.au&quot;], &quot;strategy&quot;: &quot;mobile&quot;, &quot;monitorName&quot;: &quot;client-sites&quot;}'
@@ -100,7 +100,7 @@
 <h2>FAQ</h2>
 <p><strong>Why is my score different from PageSpeed Insights?</strong> Both use Lighthouse with simulated mobile throttling, but each run varies a little with network and server response. Compare trends across runs, not single points.</p>
 <p><strong>Is it safe to audit an untrusted URL list?</strong> The audited page runs in a sandboxed headless Chrome whose requests go through a filtering proxy that refuses private, internal and cloud-metadata addresses.</p>
-<div class="guide-cta"><strong>Try it:</strong> <a href="https://apify.com/ausbizstack/lighthouse-core-web-vitals-bulk-auditor" target="_blank" rel="noopener noreferrer">open the Actor on Apify Store →</a> · <a href="./">more guides</a></div>
+<div class="guide-cta"><strong>Try it:</strong> <a href="https://apify.com/ausbizstack/lighthouse-pagespeed-audit" target="_blank" rel="noopener noreferrer">open the Actor on Apify Store →</a> · <a href="./">more guides</a></div>
   </main>
   <footer>
     <div class="container">
