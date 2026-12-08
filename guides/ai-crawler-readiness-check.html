@@ -38,7 +38,7 @@
 <p><strong>Tools used:</strong></p>
 <ul>
 <li><a href="https://apify.com/ausbizstack/agent-readiness-bulk-auditor" target="_blank" rel="noopener noreferrer">Agent-Readiness Auditor | poppy.json, llms.txt &amp; MCP Checker</a>: a 0-100 score from 15 evidence-backed checks, plus ready-to-paste fix files.</li>
-<li><a href="https://apify.com/ausbizstack/ai-geo-llms-txt-auditor" target="_blank" rel="noopener noreferrer">llms.txt Generator &amp; Checker – AI Crawler Checker &amp; GEO Audit</a>: checks llms.txt and AI-crawler rules, and generates draft <code>llms.txt</code>, <code>llms-full.txt</code> and JSON-LD for each site.</li>
+<li><a href="https://apify.com/ausbizstack/llms-txt-generator" target="_blank" rel="noopener noreferrer">llms.txt Generator &amp; Checker – AI Crawler Checker &amp; GEO Audit</a>: checks llms.txt and AI-crawler rules, and generates draft <code>llms.txt</code>, <code>llms-full.txt</code> and JSON-LD for each site.</li>
 </ul>
 <h2>What "AI-ready" means in practice</h2>
 <p>There is no single standard, so check the signals that AI systems actually use today:</p>
@@ -68,7 +68,7 @@
 </ul>
 <p>Checks that a site blocks (401, 403, 429 or a bot challenge) are left out of the score and marked as unverified, never reported as "missing".</p>
 <h2>Step 2: Generate the llms.txt and JSON-LD deliverables</h2>
-<p>For sites that need the files written, run the <a href="https://apify.com/ausbizstack/ai-geo-llms-txt-auditor" target="_blank" rel="noopener noreferrer">llms.txt Generator &amp; Checker</a>:</p>
+<p>For sites that need the files written, run the <a href="https://apify.com/ausbizstack/llms-txt-generator" target="_blank" rel="noopener noreferrer">llms.txt Generator &amp; Checker</a>:</p>
 <pre><code class="language-json">{
   &quot;targets&quot;: [&quot;https://yourclient.com.au&quot;, &quot;https://anotherclient.com&quot;],
   &quot;crawlInternalPages&quot;: true,
@@ -101,7 +101,7 @@ Disallow: /
 <li><strong>n8n:</strong> the Apify node's <strong>Run an Actor and get dataset</strong> operation (<a href="https://docs.apify.com/platform/integrations/n8n" target="_blank" rel="noopener noreferrer">Apify's n8n guide</a>), or import our workflows: <a href="../templates/n8n/agent-readiness-bulk-auditor.workflow.json">agent-readiness</a>, <a href="../templates/n8n/ai-geo-llms-txt-auditor.workflow.json">llms.txt / GEO</a>.</li>
 <li><strong>AI agents (MCP):</strong> point Claude, Cursor or any MCP client at the hosted <a href="https://docs.apify.com/platform/integrations/mcp" target="_blank" rel="noopener noreferrer">Apify MCP server</a> with both tools preloaded:</li>
 </ul>
-<pre><code class="language-text">https://mcp.apify.com/?tools=ausbizstack/agent-readiness-bulk-auditor,ausbizstack/ai-geo-llms-txt-auditor
+<pre><code class="language-text">https://mcp.apify.com/?tools=ausbizstack/agent-readiness-bulk-auditor,ausbizstack/llms-txt-generator
 </code></pre>
 <p>Sign in with Apify OAuth, or send <code>Authorization: Bearer &lt;your Apify token&gt;</code>.</p>
 <h2>Cost</h2>
