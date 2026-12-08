@@ -10,7 +10,7 @@
         "useNewZLibDeCompress": true
       },
       "mapper": {
-        "url": "https://api.apify.com/v2/acts/ausbizstack~multi-location-franchise-footprint-mapper/run-sync-get-dataset-items?timeout=300",
+        "url": "https://api.apify.com/v2/acts/ausbizstack~store-locator-scraper/run-sync-get-dataset-items?timeout=300",
         "method": "post",
         "headers": [
           {
