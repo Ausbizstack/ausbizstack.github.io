@@ -10,7 +10,7 @@
         "useNewZLibDeCompress": true
       },
       "mapper": {
-        "url": "https://api.apify.com/v2/acts/ausbizstack~b2b-email-security-dmarc-spf-auditor/run-sync-get-dataset-items?timeout=300",
+        "url": "https://api.apify.com/v2/acts/ausbizstack~dmarc-checker/run-sync-get-dataset-items?timeout=300",
         "method": "post",
         "headers": [
           {
