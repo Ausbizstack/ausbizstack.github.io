@@ -9,9 +9,9 @@ https://mcp.apify.com/?tools=ausbizstack/lighthouse-pagespeed-audit,ausbizstack/
 ```
 
 ## Tools
-- [`ausbizstack--lighthouse-core-web-vitals-bulk-auditor`](https://apify.com/ausbizstack/lighthouse-pagespeed-audit)
+- [`ausbizstack--lighthouse-pagespeed-audit`](https://apify.com/ausbizstack/lighthouse-pagespeed-audit)
 - [`ausbizstack--agent-readiness-bulk-auditor`](https://apify.com/ausbizstack/agent-readiness-bulk-auditor)
-- [`ausbizstack--ai-geo-llms-txt-auditor`](https://apify.com/ausbizstack/llms-txt-generator)
+- [`ausbizstack--llms-txt-generator`](https://apify.com/ausbizstack/llms-txt-generator)
 
 Plus Apify's run helpers: `get-actor-run`, `get-dataset-items`, `get-key-value-store-record`, `abort-actor-run`.
 
