@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Ausbizstack/dmarc-checker",
+  "title": "AusBizStack DMARC Checker",
+  "description": "Bulk DMARC, SPF and DKIM email-security checker with copy-paste DNS fixes, via Apify.",
+  "repository": {
+    "url": "https://github.com/Ausbizstack/ausbizstack.github.io",
+    "source": "github",
+    "subfolder": "mcp/dmarc-checker"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/Ausbizstack/ausbizstack.github.io/tree/main/mcp/dmarc-checker",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=ausbizstack/dmarc-checker",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. Your Apify API token as 'Bearer <token>'. Leave empty to sign in to Apify with OAuth.",
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

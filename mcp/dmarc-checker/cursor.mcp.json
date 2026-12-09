@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "ausbizstack-dmarc-checker": {
+      "url": "https://mcp.apify.com/?tools=ausbizstack/dmarc-checker"
+    }
+  }
+}
