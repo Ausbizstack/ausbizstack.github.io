@@ -9,18 +9,18 @@ https://mcp.apify.com/?tools=ausbizstack/tech-stack-detector,ausbizstack/llms-tx
 ```
 
 ## Tools
-- [`ausbizstack--b2b-tech-stack-contact-abn-enricher`](https://apify.com/ausbizstack/tech-stack-detector)
-- [`ausbizstack--ai-geo-llms-txt-auditor`](https://apify.com/ausbizstack/llms-txt-generator)
-- [`ausbizstack--b2b-email-security-dmarc-spf-auditor`](https://apify.com/ausbizstack/dmarc-checker)
-- [`ausbizstack--au-abn-kyb-commercial-lead-enricher`](https://apify.com/ausbizstack/abn-lookup)
-- [`ausbizstack--shopify-ecommerce-tech-pixel-auditor`](https://apify.com/ausbizstack/shopify-app-detector)
-- [`ausbizstack--b2b-hiring-intent-ats-careers-enricher`](https://apify.com/ausbizstack/ats-detector)
-- [`ausbizstack--b2b-saas-pricing-tier-plg-auditor`](https://apify.com/ausbizstack/saas-pricing-scraper)
-- [`ausbizstack--multi-location-franchise-footprint-mapper`](https://apify.com/ausbizstack/store-locator-scraper)
+- [`ausbizstack--tech-stack-detector`](https://apify.com/ausbizstack/tech-stack-detector)
+- [`ausbizstack--llms-txt-generator`](https://apify.com/ausbizstack/llms-txt-generator)
+- [`ausbizstack--dmarc-checker`](https://apify.com/ausbizstack/dmarc-checker)
+- [`ausbizstack--abn-lookup`](https://apify.com/ausbizstack/abn-lookup)
+- [`ausbizstack--shopify-app-detector`](https://apify.com/ausbizstack/shopify-app-detector)
+- [`ausbizstack--ats-detector`](https://apify.com/ausbizstack/ats-detector)
+- [`ausbizstack--saas-pricing-scraper`](https://apify.com/ausbizstack/saas-pricing-scraper)
+- [`ausbizstack--store-locator-scraper`](https://apify.com/ausbizstack/store-locator-scraper)
 - [`ausbizstack--website-screenshot-api`](https://apify.com/ausbizstack/website-screenshot-api)
 - [`ausbizstack--company-enrichment-by-domain`](https://apify.com/ausbizstack/company-enrichment-by-domain)
 - [`ausbizstack--agent-readiness-bulk-auditor`](https://apify.com/ausbizstack/agent-readiness-bulk-auditor)
-- [`ausbizstack--lighthouse-core-web-vitals-bulk-auditor`](https://apify.com/ausbizstack/lighthouse-pagespeed-audit)
+- [`ausbizstack--lighthouse-pagespeed-audit`](https://apify.com/ausbizstack/lighthouse-pagespeed-audit)
 
 Plus Apify's run helpers: `get-actor-run`, `get-dataset-items`, `get-key-value-store-record`, `abort-actor-run`.
 
