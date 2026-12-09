@@ -10,11 +10,11 @@ https://mcp.apify.com/?tools=ausbizstack/company-enrichment-by-domain,ausbizstac
 
 ## Tools
 - [`ausbizstack--company-enrichment-by-domain`](https://apify.com/ausbizstack/company-enrichment-by-domain)
-- [`ausbizstack--b2b-tech-stack-contact-abn-enricher`](https://apify.com/ausbizstack/tech-stack-detector)
-- [`ausbizstack--b2b-email-security-dmarc-spf-auditor`](https://apify.com/ausbizstack/dmarc-checker)
-- [`ausbizstack--au-abn-kyb-commercial-lead-enricher`](https://apify.com/ausbizstack/abn-lookup)
-- [`ausbizstack--b2b-hiring-intent-ats-careers-enricher`](https://apify.com/ausbizstack/ats-detector)
-- [`ausbizstack--shopify-ecommerce-tech-pixel-auditor`](https://apify.com/ausbizstack/shopify-app-detector)
+- [`ausbizstack--tech-stack-detector`](https://apify.com/ausbizstack/tech-stack-detector)
+- [`ausbizstack--dmarc-checker`](https://apify.com/ausbizstack/dmarc-checker)
+- [`ausbizstack--abn-lookup`](https://apify.com/ausbizstack/abn-lookup)
+- [`ausbizstack--ats-detector`](https://apify.com/ausbizstack/ats-detector)
+- [`ausbizstack--shopify-app-detector`](https://apify.com/ausbizstack/shopify-app-detector)
 
 Plus Apify's run helpers: `get-actor-run`, `get-dataset-items`, `get-key-value-store-record`, `abort-actor-run`.
 
