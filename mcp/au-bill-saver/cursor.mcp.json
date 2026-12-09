@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "ausbizstack-au-bill-saver": {
+      "url": "https://mcp.apify.com/?tools=ausbizstack/australian-energy-plan-comparison"
+    }
+  }
+}
