@@ -1,5 +1,7 @@
 # AU Bill Saver by AusBizStack
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ausbizstack-ausbizstack-github-io-d305d6bd/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ausbizstack-ausbizstack-github-io-d305d6bd)
+
 Compare Australian electricity and gas plans by postcode from official AER/CDR data, via Apify.
 
 Endpoint (official hosted Apify MCP server, preloaded with this Actor):
